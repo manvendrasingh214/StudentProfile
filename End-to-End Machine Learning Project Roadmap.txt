@@ -1,0 +1,42 @@
+Step 1: Import Libraries
+Step 2: Load the Dataset
+Step 3: Exploratory Data Analysis (EDA)
+	- Basic Information
+	- Missing Values
+	- Duplicate Records
+	- Unique Values
+	- Target Variable Analysis
+Step 4: Data Cleaning
+	- Missing Values
+	- Incorrect Values
+	- Outlier Detection
+	- Inconsistent Data
+	- Data Type Conversion
+Step 5: Exploratory Data Analysis (Visualization)
+	- Univariate Analysis (Histogram, Count Plot, Pie Chart, Box Plot)
+	- Bivariate Analysis (Scatter Plot, Bar Plot, Violin Plot)
+	- Multivariate Analysis (Correlation Matrix, Heatmap, Pairplot (if feasible))
+Step 6: Feature Engineering (If Required)
+	- Create new features
+	- Remove useless columns
+	- Feature selection
+	- Feature importance
+Step 7: Data Preprocessing
+	- Encoding
+	- Feature Scaling
+	- StandardScaler
+	- MinMaxScaler
+Step 8: Train-Test Split
+Step 9: Feature Scaling
+Step 10: Model Selection
+Step 11: Model Training
+Step 12: Model Prediction
+Step 13: Model Evaluation
+Step 14: Compare Multiple Models
+Step 15: Cross Validation
+Step 16: Save the Model
+Step 17: Test the Saved Model with New Data
+Step 18: Streamlit Deployment
+Step 19: Project Structure
+Step 20: Generate requirements.txt
+Step 21: Deployment
